@@ -278,3 +278,96 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ========================================
+   PHASE 04 — CINEMATIC DESIGN SYSTEM
+======================================== */
+
+.cinematic-grid {
+  background-image:
+    linear-gradient(
+      rgba(139, 92, 246, 0.055) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(139, 92, 246, 0.055) 1px,
+      transparent 1px
+    );
+
+  background-size: 50px 50px;
+
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 10%,
+    transparent 80%
+  );
+}
+
+.hero-name {
+  font-size: clamp(3.2rem, 6.4vw, 6.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+}
+
+.hero-orbit-decoration {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+
+.cinematic-line {
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary),
+    var(--accent),
+    transparent
+  );
+}
+
+.hero-status-dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.hero-status-dot::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  animation: status-pulse 2.5s ease-out infinite;
+}
+
+@keyframes status-pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-name {
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    letter-spacing: -0.045em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-status-dot::after {
+    animation: none;
+  }
+}
