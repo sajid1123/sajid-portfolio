@@ -1,0 +1,27 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 120 120"
+  fill="none"
+>
+  <defs>
+    <linearGradient id="logoGradient" x1="0" y1="0"
+      x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M85 25 H48 L31 45 L79 65 L62 85 H25"
+    stroke="url(#logoGradient)"
+    stroke-width="10"
+    stroke-linejoin="bevel"
+  />
+
+  <path
+    d="M97 25 L87 39 M23 71 L13 85"
+    stroke="#22D3EE"
+    stroke-width="5"
+  />
+</svg>
